@@ -1,0 +1,2 @@
+Fredoka (carnet/fredoka.woff2) : SIL Open Font License 1.1, voir LICENCE_Fredoka_OFL.txt
+Inter (carnet/inter.woff2, reduite aux lettres latines) : Copyright 2016 The Inter Project Authors, SIL Open Font License 1.1, https://openfontlicense.org
